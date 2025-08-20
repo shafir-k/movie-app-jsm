@@ -3,7 +3,7 @@ import Search from "./components/Search";
 import Spinner from "./components/Spinner";
 import MovieCard from "./components/MovieCard";
 import { useDebounce } from "react-use";
-
+import { Analytics } from "@vercel/analytics/react";
 const baseUrl = "https://api.themoviedb.org/3";
 const apiKey = import.meta.env.VITE_TMDB_API_KEY;
 const apiOption = {
@@ -84,6 +84,7 @@ function App() {
           )}
           {}
         </section>
+        <Analytics />
       </div>
     </main>
   );
